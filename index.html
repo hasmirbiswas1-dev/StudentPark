@@ -216,7 +216,7 @@ dialog .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
 .boot { display: grid; place-items: center; min-height: 40vh; }
 
 @media (prefers-reduced-motion: reduce) {
-  * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+  *:not(.vr-fx):not(.vr-fx *) { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
 
 body[data-setup='1'] .bottomnav, body[data-setup='1'] .sidenav, body[data-setup='1'] #menuBtn { display: none; }
