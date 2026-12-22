@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "StudentPark",
+  "short_name": "StudentPark",
+  "description": "Learn, share notes, make friends, play games and talk in voice rooms.",
+  "lang": "en",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e1a1f",
+  "theme_color": "#1a7f8e",
+  "categories": ["education", "social"],
+  "icons": [
+    { "src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
